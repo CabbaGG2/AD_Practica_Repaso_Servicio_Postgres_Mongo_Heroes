@@ -70,7 +70,7 @@ public class RestHeroe {
         }
         Heroe heroeToUpdate = heroeOpt.get();
         heroeToUpdate.setAlias(datos.getAlias());
-        heroeToUpdate.setSuperPoder(datos.getSuperPoder());
+        heroeToUpdate.setSuperpoder(datos.getSuperpoder());
         heroeToUpdate.setPowerLevel(datos.getPowerLevel());
         // Actualizamos el escuadrón si se proporciona uno en los datos
         // Con esto evaluamos si el escuadron no es nulo y tiene id

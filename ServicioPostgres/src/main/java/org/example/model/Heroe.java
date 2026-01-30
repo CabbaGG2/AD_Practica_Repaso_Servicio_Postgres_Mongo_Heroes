@@ -13,7 +13,7 @@ public class Heroe {
     private Long id;
 
     private String alias;
-    private String superPoder;
+    private String superpoder;
     //Este campo se mapea a nivel_poder en la tabla
     //Se coloca esta etiqueta para que el programa conecte el atributo powerLevel con la columna nivel_poder en la base de datos
     @Column(name = "nivel_poder")
@@ -40,12 +40,12 @@ public class Heroe {
         this.alias = alias;
     }
 
-    public String getSuperPoder() {
-        return superPoder;
+    public String getSuperpoder() {
+        return superpoder;
     }
 
-    public void setSuperPoder(String superPoder) {
-        this.superPoder = superPoder;
+    public void setSuperpoder(String superpoder) {
+        this.superpoder = superpoder;
     }
 
     public int getPowerLevel() {
