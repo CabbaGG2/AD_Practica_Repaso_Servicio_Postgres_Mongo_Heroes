@@ -1,6 +1,7 @@
 package org.example.model;
 
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
@@ -8,19 +9,20 @@ import org.springframework.data.mongodb.core.mapping.Document;
 public class Heroe {
 
     @Id
-    private String id;
+    private Long id;
 
     private String alias;
-    private String superPoder;
-    private String powerLevel;
+    @JsonProperty("superpoder")
+    private String superpoder;
+    private int powerLevel;
 
     private Escuadron escuadron;
 
-    public String getId() {
+    public Long getId() {
         return id;
     }
 
-    public void setId(String id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
@@ -33,18 +35,18 @@ public class Heroe {
     }
 
     public String getSuperPoder() {
-        return superPoder;
+        return superpoder;
     }
 
     public void setSuperPoder(String superPoder) {
-        this.superPoder = superPoder;
+        this.superpoder = superPoder;
     }
 
-    public String getPowerLevel() {
+    public int getPowerLevel() {
         return powerLevel;
     }
 
-    public void setPowerLevel(String powerLevel) {
+    public void setPowerLevel(int powerLevel) {
         this.powerLevel = powerLevel;
     }
 

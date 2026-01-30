@@ -10,19 +10,19 @@ import java.util.List;
 public class Escuadron {
 
     @Id
-    private String id;
+    private Long id;
 
     private String nombreEquipo;
-    private String presupuesto_mensual;
+    private float presupuesto_mensual;
     private String base_secreta;
 
     private List<Heroe> heroes;
 
-    public String getId() {
+    public Long getId() {
         return id;
     }
 
-    public void setId(String id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
@@ -34,11 +34,11 @@ public class Escuadron {
         this.nombreEquipo = nombreEquipo;
     }
 
-    public String getPresupuesto_mensual() {
+    public float getPresupuesto_mensual() {
         return presupuesto_mensual;
     }
 
-    public void setPresupuesto_mensual(String presupuesto_mensual) {
+    public void setPresupuesto_mensual(float presupuesto_mensual) {
         this.presupuesto_mensual = presupuesto_mensual;
     }
 

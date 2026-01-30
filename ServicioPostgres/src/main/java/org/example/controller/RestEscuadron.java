@@ -34,12 +34,12 @@ public class RestEscuadron {
     }
 
     @GetMapping("/obtenerPorName/{name}")
-    public ResponseEntity<Escuadron> obtenerPorName(@PathVariable String name) {
+    public ResponseEntity<List<Escuadron>> obtenerPorName(@PathVariable String name) {
         List<Escuadron> escuadrones = escuadronService.obtenerEscuadronPorEscuadronName(name);
         if (escuadrones.isEmpty() || escuadrones == null) {
             return ResponseEntity.notFound().build();
         } else {
-            return ResponseEntity.ok(escuadrones.get(0)); // Devuelve el primer escuadrón encontrado con ese nombre
+            return ResponseEntity.ok(escuadrones); // Devuelve el primer escuadrón encontrado con ese nombre
         }
     }
 

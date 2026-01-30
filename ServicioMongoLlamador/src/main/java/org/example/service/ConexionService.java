@@ -144,12 +144,12 @@ public class ConexionService {
         }
     }
 
-    public Escuadron getEscuadronByName(String nombreEquipo) {
+    public List<Escuadron> getEscuadronByName(String nombreEquipo) {
         try {
             String url = POSTGRES_BASE_URL_ESCUADRONES + "/obtenerPorName/" + nombreEquipo;
-            ResponseEntity<Escuadron> response = restTemplate.exchange(
+            ResponseEntity<List<Escuadron>> response = restTemplate.exchange(
                     url, HttpMethod.GET, null,
-                    Escuadron.class
+                    new ParameterizedTypeReference<List<Escuadron>>() {}
             );
             return response.getBody();
         } catch (HttpClientErrorException e) {
